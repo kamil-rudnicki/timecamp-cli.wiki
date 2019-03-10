@@ -2,6 +2,8 @@ Welcome to the timecamp-cli wiki!
 
 # Apple Scripts Examples
 
+## Ask about a note and a task and start timer
+
 ```
 set theResponse to display dialog "What are you working on?" default answer "" with icon note buttons {"Find matching task"}
 
@@ -10,6 +12,8 @@ set msg to do shell script "export PATH=\"/usr/local/bin:$PATH\"
 
 display dialog msg buttons {"Ok"}
 ```
+
+## Start timer and set note based on current action from OmniFocus and try to find matching task
 
 ```
 tell application "OmniFocus"
@@ -34,6 +38,8 @@ tell application "OmniFocus"
 	end tell
 end tell
 ```
+
+## Stop current timer
 
 ```
 set msg to do shell script "export PATH=\"/usr/local/bin:$PATH\"
